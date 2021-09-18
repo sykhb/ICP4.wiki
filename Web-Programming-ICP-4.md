@@ -17,6 +17,8 @@ Below are some of the code snippets of the above task.
 The output of the hover image task is as follows:
 ![](https://github.com/sykhb/ICP4/blob/main/Documentation/8.jpeg)
 ![](https://github.com/sykhb/ICP4/blob/main/Documentation/9.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/12.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/13.jpeg)
 
 # 2. GitHub User Finder
 Create an app that makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by user name
@@ -35,5 +37,7 @@ Below are the screenshots of the code used in the Github user finder task:
 ![](https://github.com/sykhb/ICP4/blob/main/Documentation/4.jpeg)
 ## Output:
 The output of the GitHub user finder task is as follows:
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/10.jpeg)
  ![](https://github.com/sykhb/ICP4/blob/main/Documentation/1.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/11.jpeg)
  
