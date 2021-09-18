@@ -10,24 +10,30 @@ When the user mouse hovers on the image, it should change the empty frame's back
 * When the mouse is moved out of the image frame, the function undo is used to return to the text frame.
 ## Code Snippets:
 Below are some of the code snippets of the above task.
-
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/5.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/6.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/7.jpeg)
 ## Output:
-The output of the hiver image task is as follows:
+The output of the hover image task is as follows:
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/8.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/9.jpeg)
 
 # 2. GitHub User Finder
-Create an app that makesthe call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by user name
+Create an app that makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by user name
 •Name of the user
 •The ID of the user
 •Profilepicture
 •Link to the user's account
-Note:There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
+Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 
-* The github user data are displayed in this task based on the username entered in the search bar. I designed the structure and alignment of the search bar, as well as user details and their profile image, in the HTML file.
-* I created a GET request that returns a response based on the username that was provided. The showUser() function is used to display the details of a github user that matches the user name specified in the search field. When the user name specified does not match the github usernames, the function noSuchUser() is run, and a user not found error is displayed.
+* The GitHub user data are displayed in this task based on the username entered in the search bar. I designed the structure and alignment of the search bar, as well as user details and their profile image, in the HTML file.
+* I created a GET request that returns a response based on the username that was provided. The showUser() function is used to display the details of a GitHub user that matches the user name specified in the search field. When the user name specified does not match the GitHub usernames, the function noSuchUser() is run, and a user not found error is displayed.
 ## Code Snippets:
-Below are the screenshots of the code used in github user finder task:
-
+Below are the screenshots of the code used in the Github user finder task:
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/2.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/3.jpeg)
+![](https://github.com/sykhb/ICP4/blob/main/Documentation/4.jpeg)
 ## Output:
-The output of the github user finder task is as follows:
- 
+The output of the GitHub user finder task is as follows:
+ ![](https://github.com/sykhb/ICP4/blob/main/Documentation/1.jpeg)
  
